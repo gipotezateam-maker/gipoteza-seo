@@ -5,16 +5,16 @@
     "total": 1,
     "ok": 0,
     "redirect": 0,
-    "client_err": 1,
-    "server_err": 0,
+    "client_err": 0,
+    "server_err": 1,
     "network_err": 0
   },
   "issues": [
     {
       "url": "https://gipoteza.agency/",
-      "check": "http_4xx",
-      "severity": "high",
-      "detail": "HTTP 404"
+      "check": "http_5xx",
+      "severity": "critical",
+      "detail": "HTTP 500"
     }
   ],
   "psi": {}
